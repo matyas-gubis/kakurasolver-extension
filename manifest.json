@@ -1,0 +1,24 @@
+{
+    "name": "KakuraSolve",
+    "description": "An extension that makes you a Kakurasu god",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_icon": "Kak_v1.png",
+        "default_popup": "popup/popup.html"
+    },
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.puzzle-kakurasu.com/*"
+            ],
+            "js": [
+                "scripts/content.js"
+            ]
+        }
+    ]
+}
